@@ -17,3 +17,7 @@ Corvophase is a browser extension for **YouTube, YouTube Shorts, and Twitch**. O
 Corvophase processes audio and saves settings in your browser. It requires no account and sends no telemetry.
 
 **Version 3.0 is in private testing.**
+
+---
+
+<p align="center"><em>Build something useful. Give people the freedom to make it their own. Let those who can afford to help keep it available to those who can't.</em></p>
