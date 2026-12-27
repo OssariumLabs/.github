@@ -18,6 +18,14 @@ Corvophase processes audio and saves settings in your browser. It requires no ac
 
 **Version 3.0 is in private testing.**
 
+## Support Ossarium Labs
+
+> Your support makes my life a little easier, so I can keep making yours a little easier, too. 💜
+>
+> — gNecrOz
+
+You can [leave a tip on Ko-fi](https://ko-fi.com/gnecroz) if you’d like. Tips are always optional.
+
 ---
 
 <p align="center"><em>Build something useful. Give people the freedom to make it their own. Let those who can afford to help keep it available to those who can't.</em></p>
